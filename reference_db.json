@@ -1,0 +1,22 @@
+{
+  "Google Chrome": {
+    "latest_version": "148.0.7778.168",
+    "risk_level": "LOW"
+  },
+  "Microsoft Edge": {
+    "latest_version": "148.0.3967.54",
+    "risk_level": "LOW"
+  },
+  "Git": {
+    "latest_version": "2.54.0",
+    "risk_level": "MEDIUM"
+  },
+  "OpenRGB": {
+    "latest_version": "0.9.1646",
+    "risk_level": "LOW"
+  },
+  "MPC-HC": {
+    "latest_version": "2.7.1",
+    "risk_level": "MEDIUM"
+  }
+}
