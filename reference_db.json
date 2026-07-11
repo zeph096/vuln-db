@@ -1,27 +1,79 @@
 {
   "Google Chrome": {
-    "latest_version": "148.0.7778.168",
-    "cve_count": 5,
+    "latest_version": "150.0.7871.100",
+    "cve_count": 12,
+    "highest_score": 9.8,
     "source": "local"
   },
   "Microsoft Edge": {
-    "latest_version": "148.0.3967.54",
-    "cve_count": 3,
-    "source": "local"
-  },
-  "Git": {
-    "latest_version": "2.54.0",
+    "latest_version": "150.0.4078.65",
     "cve_count": 8,
     "source": "local"
   },
+  "Git": {
+    "latest_version": "2.55.0",
+    "cve_count": 2,
+    "source": "local"
+  },
   "OpenRGB": {
-    "latest_version": "0.9.1646",
-    "cve_count": 1,
+    "latest_version": "1.0.0",
+    "cve_count": 0,
     "source": "local"
   },
   "MPC-HC": {
-    "latest_version": "2.7.1",
-    "cve_count": 4,
+    "latest_version": "2.7.3",
+    "cve_count": 1,
+    "source": "local"
+  },
+  "7-Zip": {
+    "latest_version": "24.09",
+    "cve_count": 2,
+    "source": "local"
+  },
+  "Notepad++": {
+    "latest_version": "8.9.6",
+    "cve_count": 0,
+    "source": "local"
+  },
+  "VLC media player": {
+    "latest_version": "3.0.21",
+    "cve_count": 3,
+    "source": "local"
+  },
+  "WinRAR": {
+    "latest_version": "7.13",
+    "cve_count": 6,
+    "source": "local"
+  },
+  "Adobe Acrobat Reader DC": {
+    "latest_version": "2026.001.20100",
+    "cve_count": 14,
+    "highest_score": 9.1,
+    "source": "local"
+  },
+  "GIMP": {
+    "latest_version": "3.0.4",
+    "cve_count": 1,
+    "source": "local"
+  },
+  "PuTTY": {
+    "latest_version": "0.83",
+    "cve_count": 0,
+    "source": "local"
+  },
+  "Wireshark": {
+    "latest_version": "4.4.3",
+    "cve_count": 3,
+    "source": "local"
+  },
+  "Microsoft Visual Studio Code": {
+    "latest_version": "1.99.0",
+    "cve_count": 0,
+    "source": "local"
+  },
+  "Discord": {
+    "latest_version": "1.0.9187",
+    "cve_count": 0,
     "source": "local"
   }
 }
